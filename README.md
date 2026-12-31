@@ -61,7 +61,7 @@ Zhipeng Cai, Meta Inc, homepage: https://zhipengcai.github.io/, email: czptc2h a
 
 Install transformers to do inference with our model.
 
-    pip install transformers>=5.4.0
+    pip install "transformers>=5.4.0"
 
 Since VLM³ maintain the architecture of the base model (Qwen3-vl-4B), we can call the model for inference the same as the original VLM.
 
